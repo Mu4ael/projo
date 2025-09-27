@@ -1,0 +1,33 @@
+.header {
+    width: 100%;
+    height: 72px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #fff;
+    .input {
+        width: 800px;
+        position: relative;
+        input {
+            width: 100%;
+            padding: 8px 16px;
+            border: 1px solid #70C05B;
+            border-radius: 8px;
+        } 
+        .list {
+            position: absolute;
+            left: 0;
+            display: flex;
+            gap: 20px;
+            flex-direction: column;
+            background-color: #fff;
+            padding: 20px;
+            z-index: 5;
+            p {
+                cursor: pointer;
+                font-size: 18px;
+            }
+        }
+    }
+    
+}

@@ -1,0 +1,305 @@
+.container {
+  max-width: 1208px;
+  margin: 72px auto 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #414141;
+      line-height: 150%;
+    }
+    .otherInfo {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      .ark {
+        font-size: 12px;
+        line-height: 150%;
+      }
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        .ratingImg {
+          height: 16px;
+          img {
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        p {
+          font-size: 14px;
+          line-height: 150%;
+          color: #414141;
+          text-decoration: underline;
+        }
+      }
+      .share {
+        cursor: pointer;
+        padding: 4px 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        .shareImg {
+          height: 24px;
+          img {
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        p {
+          font-size: 13px;
+          color: #606060;
+          line-height: 150%;
+        }
+      }
+      .live {
+        cursor: pointer;
+        padding: 4px 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        .liveImg {
+          height: 24px;
+          img {
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        p {
+          font-size: 13px;
+          color: #606060;
+          line-height: 150%;
+        }
+      }
+    }
+    .mainInfo {
+      display: flex;
+      gap: 40px;
+      justify-content: space-between;
+      .images {
+        display: flex;
+        gap: 16px;
+        .otherImages {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+          .otherImage {
+            cursor: pointer;
+            width: 64px;
+            height: 86px;
+            background-color: #fff;
+            border-radius: 4px;
+            box-shadow: 1px 2px 4px #0000001a;
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: contain;
+            }
+          }
+        }
+        .mainImage {
+          width: 504px;
+          height: 496px;
+          background-color: #fff;
+          border-radius: 4px;
+          box-shadow: 1px 2px 4px #0000001a;
+          position: relative;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+          .discount {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #fff;
+            font-size: 16px;
+            line-height: 150%;
+            z-index: 1;
+            background-color: #ff6633;
+            padding: 4px 8px;
+            border-radius: 4px;
+          }
+        }
+      }
+      .menu {
+        display: flex;
+        flex-direction: column;
+        width: 376px;
+        min-width: 376px;
+        gap: 24px;
+        .priceDis {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          .priceCen {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+          }
+
+          p {
+            font-size: 12px;
+            color: #bfbfbf;
+            line-height: 150%;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+          }
+
+          .price2 {
+            font-size: 24px;
+            color: #606060;
+            line-height: 150%;
+          }
+          .priceText {
+            font-size: 36px;
+            color: #414141;
+            line-height: 150%;
+            font-weight: 700;
+          }
+        }
+
+        .priceText {
+          font-size: 36px;
+          color: #414141;
+          line-height: 150%;
+          font-weight: 700;
+        }
+        .buttonMenu {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          justify-content: center;
+          gap: 8px;
+          .buttonCart {
+            background-color: #ff6633;
+            border-radius: 4px;
+            width: 100%;
+            padding: 14px 16px;
+            display: flex;
+            cursor: pointer;
+            p {
+              font-size: 24px;
+              color: #fff;
+              line-height: 150%;
+              width: 100%;
+              text-align: center;
+            }
+          }
+          .bonus {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            padding: 8px 10px;
+            p {
+              font-size: 12px;
+              line-height: 150%;
+              color: #70c05b;
+              span {
+                font-weight: 700;
+              }
+            }
+          }
+          .bell {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 4px 8px;
+            .bellIcon {
+              width: 24px;
+              height: 24px;
+              .img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+              }
+            }
+            p {
+              font-size: 12px;
+              color: #606060;
+              line-height: 150%;
+            }
+          }
+        }
+        .parsInfo {
+          display: flex;
+          flex-direction: column;
+          gap: 4px;
+          li {
+            display: flex;
+            justify-content: flex-start;
+            padding: 4px 8px;
+            align-items: center;
+            p:nth-child(1) {
+              width: 200px;
+              font-size: 12px;
+              line-height: 150%;
+              color: #414141;
+            }
+            p:nth-child(2) {
+              font-size: 12px;
+              line-height: 150%;
+              color: #414141;
+              font-weight: 700;
+            }
+          }
+
+          li:nth-child(odd) {
+            background-color: #f3f2f1;
+          }
+        }
+      }
+      .similar {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 496px;
+        p {
+          font-size: 16px;
+          color: #606060;
+          font-weight: 400;
+          line-height: 150%;
+        }
+        .similarCard {
+          width: 168px;
+          height: 104px;
+          background-color: #fff;
+          border-radius: 4px;
+          box-shadow: 1px 2px 4px #0000001a;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-around;
+          align-items: center;
+          cursor: pointer;
+
+          .similarCardImg {
+            width: 100%;
+            height: 57px;
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: contain;
+            }
+          }
+          p {
+            font-size: 18px;
+            line-height: 150%;
+            color: #414141;
+            font-weight: 700;
+          }
+        }
+      }
+    }
+  }
+}

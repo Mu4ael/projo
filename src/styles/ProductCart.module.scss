@@ -1,0 +1,122 @@
+.cart {
+  width: 272px;
+  height: 349px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  box-shadow: 1px 2px 4px #0000001a;
+  overflow: hidden;
+  background-color: #fff;
+
+  .image {
+    width: 100%;
+    height: 160px;
+    position: relative;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      cursor: pointer;
+    }
+    .heart {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      padding: 4px;
+      border-radius: 4px;
+      background-color: #f3f2f1;
+      line-height: 0;
+      cursor: pointer;
+    }
+    .discount {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      font-size: 16px;
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background-color: #ff6633;
+      line-height: 150%;
+    }
+  }
+
+  .container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+
+    .price {
+      height: 45px;
+      .priceText {
+        font-size: 18px;
+        color: #414141;
+        font-weight: 700;
+        line-height: 150%;
+      }
+
+      p {
+        font-size: 12px;
+        color: #bfbfbf;
+      }
+
+      .priceDis {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 45px;
+        .price2 {
+          font-size: 16px;
+          color: #606060;
+        }
+        div {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-around;
+          height: 100%;
+        }
+      }
+    }
+    .title {
+      font-size: 16px;
+      color: #414141;
+      font-weight: 400;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+      line-height: 150%;
+      height: 48px;
+      display: block;
+      cursor: pointer;
+    }
+    .rating {
+      height: 16px;
+      width: 100%;
+      img {
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+    .buttonAdd {
+      font-size: 16px;
+      font-weight: 400;
+      color: #70c05b;
+      cursor: pointer;
+      padding: 7px;
+      line-height: 150%;
+      background-color: transparent;
+      border: 1px solid #70c05b;
+      border-radius: 4px;
+    }
+    .buttonAdd:hover {
+      color: #fff;
+      background-color: #ff6633;
+      border: 1px solid #ff6633;
+    }
+  }
+}

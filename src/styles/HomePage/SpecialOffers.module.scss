@@ -1,0 +1,66 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  .title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #414141;
+    line-height: 150%;
+  }
+
+  .list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .cart {
+      display: flex;
+      border-radius: 4px;
+      height: 200px;
+      max-width: 584px;
+      width: 100%;
+      position: relative;
+
+      div {
+        position: absolute;
+      }
+    }
+
+    .cart1 {
+      background-color: #fcd5ba;
+      .images {
+        right: 0;
+      }
+    }
+    .cart2 {
+      background-color: #e5ffde;
+      background-image: url("../../assets/images/Group\ 7106.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: 10px 10px;
+      .images {
+        right: 42px;
+        bottom: 0;
+      }
+    }
+
+    .text {
+      top: 30px;
+      left: 40px;
+      max-width: 258px;
+      h4 {
+        font-size: 24px;
+        color: #414141;
+        line-height: 150%;
+        font-weight: 700;
+      }
+
+      p {
+        font-size: 16px;
+        color: #414141;
+        line-height: 150%;
+      }
+    }
+  }
+}

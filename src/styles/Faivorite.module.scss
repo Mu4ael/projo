@@ -1,0 +1,94 @@
+.container {
+  max-width: 1208px;
+  margin: 0 auto 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+
+  h1 {
+    color: #414141;
+    font-size: 64px;
+    line-height: 150%;
+    font-weight: 700;
+  }
+  h2 {
+    color: #414141;
+    font-size: 44px;
+    line-height: 150%;
+    font-weight: 700;
+    padding: 0 0 283px;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    .buttonX {
+      padding: 4px 8px;
+      display: flex;
+      gap: 8px;
+      background-color: #f3f2f1;
+      border-radius: 4px;
+      width: min-content;
+      align-items: center;
+      cursor: pointer;
+      &:active {
+        background-color: #e6e6e6;
+      }
+      div {
+        width: 24px;
+        height: 24px;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      p {
+        padding: 0 10px;
+        font-size: 12px;
+        color: #606060;
+        line-height: 150%;
+      }
+    }
+
+    .list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+    }
+
+    .pagination {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+
+      .activePage {
+        color: #ff6633;
+        cursor: default;
+      }
+
+      button {
+        font-size: 16px;
+        color: #606060;
+        line-height: 150%;
+        cursor: pointer;
+      }
+
+      .but {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e5e5e5;
+        border-radius: 4px;
+      }
+      .but:disabled {
+        cursor: default;
+        background-color: #f3f3f3;
+      }
+    }
+  }
+}
